@@ -1,5 +1,5 @@
 pandas >= 1.5.2
-nose2 >= 0.12.0
+nose2 >= 0.16.0
 openpyxl >= 3.0.10
 black >= 22.12.0
 flake8 >= 6.0.0
